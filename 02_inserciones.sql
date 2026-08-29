@@ -1,0 +1,46 @@
+-- 1. LIMPIEZA DE DATOS PREVIOS (Orden inverso a las llaves foráneas)
+DELETE FROM VENTA;
+DELETE FROM PRODUCTO;
+DELETE FROM CLIENTE;
+DELETE FROM CATEGORIA;
+COMMIT;
+
+-- 2. INSERCIÓN DE CATEGORÍAS
+INSERT INTO CATEGORIA (NOMBRE, DESCRIPCION)
+VALUES ('Electrónica', 'Dispositivos y accesorios electrónicos');
+
+INSERT INTO CATEGORIA (NOMBRE, DESCRIPCION)
+VALUES ('Cómputo', 'Equipos de cómputo y periféricos');
+
+INSERT INTO CATEGORIA (NOMBRE, DESCRIPCION)
+VALUES ('Accesorios', 'Accesorios generales de oficina y desarrollo');
+COMMIT;
+
+-- 3. INSERCIÓN DE PRODUCTOS
+INSERT INTO PRODUCTO (NOMBRE, PRECIO, STOCK, ID_CATEGORIA, DESCRIPCION, ESTATUS)
+VALUES ('Laptop Pro 15', 18500.00, 10, 2, 'Laptop de alto rendimiento para desarrolladores', 'ACTIVO');
+
+INSERT INTO PRODUCTO (NOMBRE, PRECIO, STOCK, ID_CATEGORIA, DESCRIPCION, ESTATUS)
+VALUES ('Monitor 27 4K', 6500.00, 15, 2, 'Monitor IPS resolución 4K UHD', 'ACTIVO');
+
+INSERT INTO PRODUCTO (NOMBRE, PRECIO, STOCK, ID_CATEGORIA, DESCRIPCION, ESTATUS)
+VALUES ('Teclado Mecánico', 1200.00, 25, 3, 'Teclado mecánico RGB switch azul', 'ACTIVO');
+
+INSERT INTO PRODUCTO (NOMBRE, PRECIO, STOCK, ID_CATEGORIA, DESCRIPCION, ESTATUS)
+VALUES ('Mouse Inalámbrico', 450.00, 30, 3, 'Mouse ergonómico recargable', 'ACTIVO');
+COMMIT;
+
+-- 4. INSERCIÓN DE CLIENTES
+INSERT INTO CLIENTE (NOMBRE, APELLIDOS, CORREO, TELEFONO)
+VALUES ('Erick', 'Coyoc', 'erick.coyoc@unube.com', '5511223344');
+
+INSERT INTO CLIENTE (NOMBRE, APELLIDOS, CORREO, TELEFONO)
+VALUES ('Oscar', 'Sánchez', 'oscar.sanchez@unube.com', '5599887766');
+
+INSERT INTO CLIENTE (NOMBRE, APELLIDOS, CORREO, TELEFONO)
+VALUES ('Gerardo', 'Ávila', 'gerardo.avila@unube.com', '5544332211');
+COMMIT;
+
+
+
+
